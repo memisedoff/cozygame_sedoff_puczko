@@ -2,7 +2,9 @@ import pygame
 import sys
 from settings import WIDTH, HEIGHT, TITLE, FPS
 from engine.scene_manager import SceneManager
-from scenes.title import TitleScene
+from engine.audio import AudioManager
+from game.state import GameState
+from scenes.kitchen import KitchenScene
 
 def main():
     pygame.init()
@@ -11,14 +13,21 @@ def main():
     pygame.display.set_caption(TITLE)
     clock = pygame.time.Clock()
 
-    manager = SceneManager(screen)
-    manager.push(TitleScene(manager))
+    # Inicializar estado global y audio
+    state = GameState()
+    audio = AudioManager()
 
+    # Crear el administrador de escenas e iniciar en la cocina
+    manager = SceneManager(screen)
+    manager.push(KitchenScene(manager, state, audio))
+
+    # Bucle principal
     while True:
         dt = clock.tick(FPS) / 1000.0
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
-                pygame.quit(); sys.exit(0)
+                pygame.quit()
+                sys.exit(0)
             manager.handle_event(event)
 
         manager.update(dt)

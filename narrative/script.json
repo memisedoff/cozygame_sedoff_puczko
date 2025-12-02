@@ -5,6 +5,16 @@
       "Narrador: Tus decisiones abrirán distintos caminos."
     ]
   },
+  "kitchen_intro": {
+    "lines": [
+      "Narrador: Una mañana tranquila, en la cocina de su casa.",
+      "Narrador: El aroma del pan tostado llena el aire.",
+      "Narrador: Melani come en silencio, sin saber que este día será distinto.",
+      "Narrador: Pero en un momento, Ella se queda sin pan tostado!",
+      "Narrador: No lo puede creer.",
+      "Narrador: En un momento de desesperación, sale corriendo a la panadería a buscar pan."
+    ]
+  },
   "forest_intro": {
     "lines": [
       "Narrador: Un bosque suave, hojas que susurran...",
@@ -18,5 +28,13 @@
   "ending": {
     "kind": "Narrador: En la bondad, encontró un pequeño tesoro.",
     "neutral": "Narrador: Tal vez otra vez el camino revele más."
-  }
+  },
+  "bakery_intro": {
+  "lines": [
+    "Narrador: ¡Misión cumplida!",
+    "Narrador: Con una sonrisa, entra feliz a la panadería.",
+    "Narrador: Por fin podrá disfrutar de su pan recién horneado."
+  ]
+}
+
 }
